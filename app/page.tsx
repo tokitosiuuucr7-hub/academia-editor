@@ -328,7 +328,7 @@ export default function Home() {
               </span>
             </div>
             <div style={priceStyle}>
-              $10.000 <span style={priceUnitStyle}>/mes · ≈ $333/día</span>
+              $5.000 COP<span style={priceUnitStyle}>/mes · ≈ $166 COP/día</span>
             </div>
             <ul style={pricingListStyle}>
               <li>✔ Todo lo del plan Gratis</li>
@@ -371,7 +371,7 @@ export default function Home() {
               </span>
             </div>
             <div style={priceStyle}>
-              $12.000 <span style={priceUnitStyle}>/mes · ≈ $400/día</span>
+              $7.000 COP<span style={priceUnitStyle}>/mes · ≈ $233 COP/día</span>
             </div>
             <ul style={pricingListStyle}>
               <li>✔ Todo lo del plan Pro</li>
